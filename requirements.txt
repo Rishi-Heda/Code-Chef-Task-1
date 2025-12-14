@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg # Or psycopg2-binary, but psycopg is modern and async-friendly
+pydantic
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart # Required for file uploads (evidence)
